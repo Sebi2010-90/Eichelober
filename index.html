@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eichelober - Schafkopf Karte</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #d4af37 0%, #f4e7a1 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #8b7500;
+        }
+        
+        header h1 {
+            font-size: 3em;
+            color: #333;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            color: #555;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .card-display {
+            text-align: center;
+            margin: 30px 0;
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 15px;
+            border: 3px solid #d4af37;
+        }
+        
+        .card-icon {
+            font-size: 120px;
+            margin: 20px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        .info-section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f0f4ff;
+            border-left: 5px solid #667eea;
+            border-radius: 10px;
+        }
+        
+        .info-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        
+        .info-section p {
+            color: #555;
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .info-section ul {
+            margin-left: 20px;
+            color: #555;
+            font-size: 1.1em;
+            line-height: 1.8;
+        }
+        
+        .info-section li {
+            margin: 8px 0;
+        }
+        
+        .rules-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .rule-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .rule-box h3 {
+            margin-bottom: 10px;
+            font-size: 1.3em;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            padding-bottom: 10px;
+        }
+        
+        .rule-box p {
+            line-height: 1.6;
+        }
+        
+        .ranking {
+            background: #fffacd;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border: 2px solid #d4af37;
+        }
+        
+        .ranking h3 {
+            color: #8b7500;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .ranking-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        
+        .ranking-table th {
+            background: #d4af37;
+            color: #333;
+            padding: 10px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .ranking-table td {
+            padding: 10px;
+            border-bottom: 1px solid #d4af37;
+            color: #555;
+        }
+        
+        .ranking-table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            .rules-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎴 Eichelober</h1>
+            <p>Die höchste Karte im deutschen Schafkopf</p>
+        </header>
+        
+        <div class="content">
+            <div class="card-display">
+                <div class="card-icon">🎯</div>
+                <h2>Eichelober (Eichel-Ober)</h2>
+                <p style="font-size: 1.1em; color: #666;">Die Eichel-Ober ist in den meisten Fällen die stärkste Karte im Schafkopf</p>
+            </div>
+            
+            <div class="info-section">
+                <h2>📖 Was ist die Eichelober?</h2>
+                <p>
+                    Die Eichelober (auch Eichel-Ober genannt) ist eine Spielkarte aus dem deutschen Schafkopf-Blatt. Sie gehört zur Kartenfarbe Eichel und ist vom Rang her ein Ober (vergleichbar mit dem Bauer im französischen Kartendeck).
+                </p>
+                <p>
+                    In der klassischen Schafkopf-Wertung ist die Eichelober die höchstrangige Karte und schlägt daher fast alle anderen Karten. Sie ist nur in sehr speziellen Spielvarianten nicht die stärkste Karte.
+                </p>
+            </div>
+            
+            <div class="info-section">
+                <h2>🎮 Eigenschaften der Eichelober</h2>
+                <ul>
+                    <li><strong>Wert:</strong> 30 Punkte</li>
+                    <li><strong>Farbe:</strong> Eichel (Eiche/Grün)</li>
+                    <li><strong>Rang:</strong> Ober (zweithöchste Kartenart nach dem König)</li>
+                    <li><strong>Spielstärke:</strong> Die stärkste Karte im Spiel</li>
+                    <li><strong>Besonderheit:</strong> Gehört zu den Obers, die auch außerhalb des Trumfs spielbar sind</li>
+                </ul>
+            </div>
+            
+            <div class="rules-grid">
+                <div class="rule-box">
+                    <h3>🏆 Im Farbspiel</h3>
+                    <p>Im Farbspiel gilt die Eichelober als Trumpf, wenn Eichel die Trumpffarbe ist. In diesem Fall schlägt sie alle anderen Trümpfe und Nicht-Trümpfe.</p>
+                </div>
+                
+                <div class="rule-box">
+                    <h3>👔 Im Ober-Solo</h3>
+                    <p>In einem Ober-Solo gelten alle vier Ober (Eichel, Gras, Herz und Schellen) als Trümpfe. Die Eichelober ist auch hier die höchste Karte.</p>
+                </div>
+                
+                <div class="rule-box">
+                    <h3>🎪 Im König-Solo</h3>
+                    <p>Im König-Solo sind die vier Könige Trumpf. Die Eichelober zählt allerdings nicht als Trumpf und ist daher nur eine normale Eichel-Karte.</p>
+                </div>
+                
+                <div class="rule-box">
+                    <h3>🚫 Im Schneider-Spiel</h3>
+                    <p>Im Schneider-Spiel gibt es Trumpf. Die Eichelober behält ihre Position als Trumpf, wenn Eichel Trumpf ist, oder ist eine normale Karte bei anderen Trumpffarben.</p>
+                </div>
+            </div>
+            
+            <div class="ranking">
+                <h3>🥇 Kartenrangfolge im Schafkopf</h3>
+                <table class="ranking-table">
+                    <thead>
+                        <tr>
+                            <th>Rang</th>
+                            <th>Karte</th>
+                            <th>Punkte</th>
+                            <th>Besonderheit</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Eichelober</td>
+                            <td>30</td>
+                            <td>Höchste Karte</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Grasober</td>
+                            <td>30</td>
+                            <td>Zweite Ober</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Herzober</td>
+                            <td>30</td>
+                            <td>Dritte Ober</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Schellenober</td>
+                            <td>30</td>
+                            <td>Vierte Ober</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Trumpf König</td>
+                            <td>10</td>
+                            <td>Höchster König bei Farbspiel</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Trumpf Zehn</td>
+                            <td>10</td>
+                            <td>Zweite Karte des Trumfs</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="info-section">
+                <h2>💡 Strategische Tipps</h2>
+                <ul>
+                    <li>Die Eichelober ist eine sehr wertvolle Karte – behalte sie für wichtige Stiche auf.</li>
+                    <li>Wenn du die Eichelober hast, bist du in einer starken Position im Spiel.</li>
+                    <li>Gegner werden versuchen, dich zum Ausspielen der Eichelober zu zwingen.</li>
+                    <li>Strategisch spielt man die Eichelober oft spät im Spiel aus, um den höchsten Wert zu erzielen.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Eichelober-Infoseite | Schafkopf Kartenspiel</p>
+            <p>Klassisches deutsches Kartenspiel</p>
+        </footer>
+    </div>
+</body>
+</html>
